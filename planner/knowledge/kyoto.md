@@ -1,0 +1,2 @@
+- Cluster Fushimi Inari with southern temples.
+- Arashiyama can fill half a day on low budget.

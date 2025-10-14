@@ -1,0 +1,2 @@
+- Set a cash cap for Dotonbori street food.
+- Osaka Amazing Pass can pay off if you stack attractions.

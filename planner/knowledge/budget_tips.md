@@ -1,0 +1,5 @@
+- Use hostels or capsule hotels; check student discounts or free walking tours.
+- Buy multi-day transit passes if riding often.
+- Prioritize free parks/viewpoints and cluster sights to reduce transit.
+- Convenience-store breakfasts; splurge selectively.
+- Look for museum free days.

@@ -1,0 +1,2 @@
+- Consider Tokyo Subway Pass (24/48/72h).
+- teamLab Planets is paid; book off-peak.
